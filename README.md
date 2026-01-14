@@ -31,9 +31,13 @@ Others: REST APIs, JSON, Git
 LeafGuard
 
 ⚙️ Setup
+
 git clone <repo-url>
+
 npm install
+
 npx react-native run-android
+
 
 📌 Notes
 
